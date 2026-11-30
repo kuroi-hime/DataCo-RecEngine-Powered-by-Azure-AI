@@ -1,0 +1,2 @@
+﻿NAME,TYPE,KIND,RESOURCE GROUP,LOCATION,SUBSCRIPTION,DEFENDER FOR STORAGE,RESOURCE LINK
+"fintechdata2","Storage account","StorageV2","hamada-halima","West Europe","formation-devops-simplon","Not protected","https://portal.azure.com#resource/subscriptions/59b3f2eb-caba-469e-afca-cde678d49c24/resourceGroups/hamada-halima/providers/Microsoft.Storage/storageAccounts/fintechdata2"
